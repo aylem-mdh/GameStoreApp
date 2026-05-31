@@ -91,7 +91,5 @@ Practicar:
 
 ## 👨‍💻 Autor
 
-Proyecto de aprendizaje en .NET<img width="412" height="337" alt="03_mostrar_juegos png" src="https://github.com/user-attachments/assets/8715b1ab-fd81-40dc-9fc5-8c3e895f977c" />
-<img width="475" height="517" alt="02_create_game png" src="https://github.com/user-attachments/assets/703e90bd-a14b-46b3-b5a2-1408da46aa93" />
-<img width="421" height="306" alt="01_home_menu png" src="https://github.com/user-attachments/assets/0cef0922-35dd-4fcf-b6ea-86045a4e5d35" />
+Proyecto de aprendizaje en .NET
 
