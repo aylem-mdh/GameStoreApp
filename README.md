@@ -1,7 +1,7 @@
 # 🎮 GameStoreApp
 
 GameStoreApp es una aplicación de consola desarrollada en .NET 8 con C#, usando Entity Framework Core y SQLite.  
-Permite gestionar videojuegos con operaciones CRUD completas.
+Permite gestionar videojuegos mediante operaciones CRUD completas.
 
 ---
 
@@ -11,7 +11,7 @@ Permite gestionar videojuegos con operaciones CRUD completas.
 - C#
 - Entity Framework Core
 - SQLite
-- Consola
+- Aplicación de consola
 
 ---
 
@@ -28,21 +28,21 @@ Permite gestionar videojuegos con operaciones CRUD completas.
 ## 🧠 Estructura del proyecto
 
 - Models → VideoGame  
-- Data → DbContext (SQLite)  
-- Services → Lógica del CRUD  
+- Data → AppDbContext (SQLite)  
+- Services → GameService (lógica CRUD)  
 - Program → Menú de consola  
 
 ---
 
 ## 🗄️ Base de datos
 
-SQLite local con la tabla:
+SQLite con la tabla:
 
-- Id
-- Title
-- Genre
-- Price
-- Stock
+- Id  
+- Title  
+- Genre  
+- Price  
+- Stock  
 
 ---
 
@@ -59,22 +59,19 @@ dotnet run
 ## 📸 Capturas del proyecto
 
 ### 🟢 Menú principal
-![menu](01_menu_principal.png)
+![Menú principal](https://github.com/user-attachments/assets/0cef0922-35dd-4fcf-b6ea-86045a4e5d35)
 
 ### ➕ Añadir videojuego
-![create](02_crear_juego.png)<img width="412" height="337" alt="03_mostrar_juegos png" src="https://github.com/user-attachments/assets/d95fe14a-343c-40e1-be22-f6c9df4f4c9a" />
-<img width="475" height="517" alt="02_create_game png" src="https://github.com/user-attachments/assets/1215876a-0409-43cd-9300-9171d431016d" />
-<img width="421" height="306" alt="01_home_menu png" src="https://github.com/user-attachments/assets/fbfa0495-09bb-4994-ae97-51b08a582f7d" />
-
+![Crear juego](https://github.com/user-attachments/assets/703e90bd-a14b-46b3-b5a2-1408da46aa93)
 
 ### 📄 Listado de videojuegos
-![list](03_listado_juegos.png)
+![Listado](https://github.com/user-attachments/assets/8715b1ab-fd81-40dc-9fc5-8c3e895f977c)
 
 ---
 
 ## ⚠️ Problemas comunes
 
-❌ Error "no such table: VideoGames"  
+❌ Error: "no such table: VideoGames"  
 👉 Solución:
 ```bash
 dotnet ef database update
@@ -82,7 +79,7 @@ dotnet ef database update
 
 ---
 
-## 🎯 Objetivo
+## 🎯 Objetivo del proyecto
 
 Practicar:
 - CRUD en C#
@@ -94,4 +91,7 @@ Practicar:
 
 ## 👨‍💻 Autor
 
-Proyecto de aprendizaje en .NET
+Proyecto de aprendizaje en .NET<img width="412" height="337" alt="03_mostrar_juegos png" src="https://github.com/user-attachments/assets/8715b1ab-fd81-40dc-9fc5-8c3e895f977c" />
+<img width="475" height="517" alt="02_create_game png" src="https://github.com/user-attachments/assets/703e90bd-a14b-46b3-b5a2-1408da46aa93" />
+<img width="421" height="306" alt="01_home_menu png" src="https://github.com/user-attachments/assets/0cef0922-35dd-4fcf-b6ea-86045a4e5d35" />
+
